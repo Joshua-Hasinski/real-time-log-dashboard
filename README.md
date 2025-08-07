@@ -10,6 +10,13 @@ This is a full-stack application that visualizes real-time streaming data. The p
 *In the demo above, the React frontend maintains a persistent WebSocket connection to the Python backend, receiving a continuous stream of JSON data which is then used to update the chart and the live log panel in real-time.*
 
 ---
+## Key Features
+- **Real-Time Data Streaming:** Utilizes WebSockets for a persistent, low-latency connection between the server and client.
+- **Live Chart Visualization:** Employs the Recharts library to render a dynamic line chart that updates every two seconds.
+- **Full-Stack Architecture:** Features a distinct Python backend for data generation and a React frontend for the user interface.
+- **Structured Data Handling:** Transmits data efficiently using JSON, which is parsed and managed in the frontend's state.
+
+---
 ## Technologies Used
 -   **Frontend:** React, Vite, Recharts
 -   **Backend:** Python, FastAPI, WebSockets
